@@ -6,9 +6,9 @@
 
 Stellar Orbit is a top-down mining-survival score chase for PC. Strip an ore belt with the same guns that fight the pirate swarm. Race your fuel home. Push each run deeper toward a dying star.
 
-- **Steam:** [Wishlist Stellar Orbit](https://store.steampowered.com/app/4998980/Stellar_Orbit/) (coming soon)
+- **Steam:** [Wishlist Stellar Orbit](https://store.steampowered.com/app/4998980/Stellar_Orbit/) (out December 31, 2026)
 - **Free demo:** [Steam](https://store.steampowered.com/app/4998980/Stellar_Orbit/) (Download Demo button) or [itch.io](https://stellar-orbit.itch.io/stellar-orbit)
-- **Steam Next Fest:** the demo is part of Steam Next Fest, October 2026.
+- **Steam Next Fest:** the demo took part in Steam Next Fest, October 2026.
 - **Trailer:** [watch on YouTube](https://www.youtube.com/watch?v=CeCdy9WPNNw)
 - **Platforms:** Windows, macOS, Linux / SteamOS.
 
@@ -29,7 +29,7 @@ Stellar Orbit is a top-down mining-survival score chase for PC. Strip an ore bel
 - **Solar flares** sweep the system on a cycle. They scramble your HUD and shear the screen.
 - **Seven worlds** from the safe rim to the dying star: Korrath, Sable, Oryn, Threll, Caldris, Vyne, and Morsk.
 - **A signature hazard on each world.** Ion storms lock your shields. An ember forge cooks the hull. A frost veil freezes your thrusters. A micro black hole throws your ship across the map.
-- **A pirate swarm** that grows with depth and run time. Boss encounters, and a pirate bastion to destroy on Morsk.
+- **A pirate swarm** that grows with depth and run time: calm on the rim, a storm at the star. End-of-shift bosses, and the pirate flagship waiting at Morsk.
 - **Seven hulls.** Each has a signature stat, a passive perk, and one active ability.
 - **Upgrade ladders** for shield, engine, tank, and hold. Tune your laser and rockets in the Weapon Lab.
 - **Fully voiced.** Your ship AI, Company dispatch, and pirate chatter, all with on-screen text.
@@ -46,7 +46,7 @@ Stellar Orbit is a top-down mining-survival score chase for PC. Strip an ore bel
 
 ## The demo
 
-- Play Korrath, the first world, on a fixed 15-minute shift.
+- Play Korrath, the first world, on a 10-minute shift. Beat it to unlock the 15-minute shift.
 - A short guided tour walks you through your first run.
 - Free on Steam and on itch.io. The itch.io builds run without Steam.
 
@@ -79,7 +79,7 @@ Recommended specs are on the [Steam page](https://store.steampowered.com/app/499
 
 ## AI disclosure
 
-The voice lines, non-English localization, and store art are made with generative AI tools.
+The voice lines and non-English localization are made with generative AI tools.
 
 ## Privacy
 
@@ -87,7 +87,7 @@ Stellar Orbit is a single-player game that works offline.
 
 - No analytics. No ads. No tracking.
 - No account needed beyond Steam itself.
-- On Steam, your achievements, stats, and leaderboard scores go to Steam. Steam Cloud syncs your unlocks and settings.
+- On Steam, your achievements, stats, and leaderboard scores go to Steam. Steam Cloud syncs your unlocks.
 - Crash reports stay on your computer. You decide whether to email one to support.
 
 Full policy: [privacy.md](privacy.md)

@@ -1,6 +1,6 @@
 # Stellar Orbit Privacy Policy
 
-*Last updated: October 24, 2026*
+*Last updated: December 12, 2026*
 
 Stellar Orbit is a single-player game for Windows, macOS, and Linux. It works offline. This policy explains what the game does and does not do with your data. It covers the full game and the demo, on Steam and on itch.io.
 
@@ -23,7 +23,7 @@ When you play through Steam, the game uses the Steamworks API from Valve:
 
 - **Achievements and stats** are stored on your Steam account.
 - **Leaderboards** get your run score. Steam shows it next to your Steam name.
-- **Steam Cloud** syncs `unlocks.cfg` and `settings.cfg` between your computers.
+- **Steam Cloud** syncs `unlocks.cfg` between your computers. `settings.cfg` stays on each computer.
 
 Achievements and leaderboards are in the full game only, not the demo.
 
