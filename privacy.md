@@ -1,6 +1,6 @@
 # Stellar Orbit Privacy Policy
 
-*Last updated: December 12, 2026*
+*Last updated: December 31, 2026*
 
 Stellar Orbit is a single-player game for Windows, macOS, and Linux. It works offline. This policy explains what the game does and does not do with your data. It covers the full game and the demo, on Steam and on itch.io.
 
@@ -71,4 +71,4 @@ If this policy changes, the new version will be posted at this URL with a new "L
 
 ## Contact
 
-Questions about this policy or the game? Email **support@playstellarorbit.com**.
+Questions about this policy or the game? Email **stellarorbitsupport@icloud.com**.

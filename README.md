@@ -2,11 +2,11 @@
 
 [![Watch the official trailer](images/trailer.jpg)](https://www.youtube.com/watch?v=CeCdy9WPNNw)
 
-> Mine deeper than your fuel can carry you, while solar flares scramble your instruments.
+> Ten minutes on the clock. One more asteroid, or one last dash home?
 
-Stellar Orbit is a top-down mining-survival score chase for PC. Strip an ore belt with the same guns that fight the pirate swarm. Race your fuel home. Push each run deeper toward a dying star.
+Stellar Orbit is a top-down space shooter about mining asteroids under pressure. Use the same guns to split rock and fight pirates. Haul the ore home, upgrade your ship and chase a higher score on seven worlds around a dying star.
 
-- **Steam:** [Wishlist Stellar Orbit](https://store.steampowered.com/app/4998980/Stellar_Orbit/) (out December 31, 2026)
+- [Play Stellar Orbit on Steam](https://store.steampowered.com/app/4998980/Stellar_Orbit/) · Released December 23, 2026
 - **Free demo:** [Steam](https://store.steampowered.com/app/4998980/Stellar_Orbit/) (Download Demo button) or [itch.io](https://stellar-orbit.itch.io/stellar-orbit)
 - **Steam Next Fest:** the demo took part in Steam Next Fest, October 2026.
 - **Trailer:** [watch on YouTube](https://www.youtube.com/watch?v=CeCdy9WPNNw)
@@ -19,9 +19,9 @@ Stellar Orbit is a top-down mining-survival score chase for PC. Strip an ore bel
 1. You start at a station in the middle of an ore belt.
 2. Fly out and shoot rocks to mine them. There is no drill: your laser and rockets do the mining.
 3. Pull the ore shards in with your tractor beam.
-4. Thrust burns fuel, and the belt has no refuelling. Ore gets richer and pirates get worse the farther you go.
-5. Dock inside the station's buoy ring to sell your hold, refit, and refuel.
-6. Run dry or get destroyed, and the run is over. Your score is how rich, how deep, and how long you lasted.
+4. Head farther out for richer ore. Watch for pirate patrols and leave enough time to get home.
+5. Stay inside the station's buoy ring until your hold empties. Spend your earnings in the hangar and head back out.
+6. Your shift ends when time runs out or you lose your ship. Complete work orders to raise your score multiplier.
 
 ## Features
 
@@ -31,7 +31,7 @@ Stellar Orbit is a top-down mining-survival score chase for PC. Strip an ore bel
 - **A signature hazard on each world.** Ion storms lock your shields. An ember forge cooks the hull. A frost veil freezes your thrusters. A micro black hole throws your ship across the map.
 - **A pirate swarm** that grows with depth and run time: calm on the rim, a storm at the star. End-of-shift bosses, and the pirate flagship waiting at Morsk.
 - **Seven hulls.** Each has a signature stat, a passive perk, and one active ability.
-- **Upgrade ladders** for shield, engine, tank, and hold. Tune your laser and rockets in the Weapon Lab.
+- **Upgrade ladders** for shields, engines, afterburners and cargo holds. Tune your laser and rockets in the Weapon Lab.
 - **Fully voiced.** Your ship AI, Company dispatch, and pirate chatter, all with on-screen text.
 - **No save to babysit.** Each run stands alone. Best scores and unlocks carry over.
 - **Steam Achievements, Leaderboards, and Cloud** in the full game on Steam.
@@ -94,7 +94,7 @@ Full policy: [privacy.md](privacy.md)
 
 ## Support
 
-Found a bug or have feedback? Email **support@playstellarorbit.com**, or post in the [Steam discussions](https://steamcommunity.com/app/4998980/discussions/).
+Found a bug or have feedback? Email **stellarorbitsupport@icloud.com**, or post in the [Steam discussions](https://steamcommunity.com/app/4998980/discussions/).
 
 To send a crash report: open **Settings → Profile → Generate report** in the game. Attach the file to your email.
 
@@ -102,7 +102,7 @@ To send a crash report: open **Settings → Profile → Generate report** in the
 
 - [Steam store page](https://store.steampowered.com/app/4998980/Stellar_Orbit/)
 - [itch.io demo](https://stellar-orbit.itch.io/stellar-orbit)
-- [YouTube](https://www.youtube.com/@playstellarorbit)
+- [YouTube](https://www.youtube.com/@StellarOrbitGame)
 
 ## License
 
