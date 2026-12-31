@@ -1,6 +1,6 @@
 # Stellar Orbit
 
-[![Watch the official trailer](images/trailer.jpg)](https://www.youtube.com/watch?v=CeCdy9WPNNw)
+[![Watch the official trailer](images/trailer.jpg)](https://www.youtube.com/watch?v=hyeaVgcIurQ)
 
 > Ten minutes on the clock. One more asteroid, or one last dash home?
 
@@ -9,7 +9,7 @@ Stellar Orbit is a top-down space shooter about mining asteroids under pressure.
 - [Play Stellar Orbit on Steam](https://store.steampowered.com/app/4998980/Stellar_Orbit/) · Released December 23, 2026
 - **Free demo:** [Steam](https://store.steampowered.com/app/4998980/Stellar_Orbit/) (Download Demo button) or [itch.io](https://stellar-orbit.itch.io/stellar-orbit)
 - **Steam Next Fest:** the demo took part in Steam Next Fest, October 2026.
-- **Trailer:** [watch on YouTube](https://www.youtube.com/watch?v=CeCdy9WPNNw)
+- **Trailer:** [watch on YouTube](https://www.youtube.com/watch?v=hyeaVgcIurQ)
 - **Platforms:** Windows, macOS, Linux / SteamOS.
 
 ---
