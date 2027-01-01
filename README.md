@@ -1,6 +1,6 @@
 # Stellar Orbit
 
-[![Watch the official trailer](images/trailer.jpg)](https://www.youtube.com/watch?v=hyeaVgcIurQ)
+[![Watch the official trailer](images/gameplay-trailer.jpg)](https://www.youtube.com/watch?v=hyeaVgcIurQ)
 
 > Ten minutes on the clock. One more asteroid, or one last dash home?
 
@@ -39,10 +39,11 @@ Stellar Orbit is a top-down space shooter about mining asteroids under pressure.
 
 ## Screenshots
 
-| | |
-|---|---|
-| ![Solar flare incoming](images/solar-flare.jpg) | ![Laser and rocket combat](images/combat.jpg) |
-| ![Frost veil hazard](images/frost-veil.jpg) | ![Hangar and Weapon Lab](images/hangar.jpg) |
+| In flight | At the station |
+|:---:|:---:|
+| ![Mining ore above Threll as the shift timer counts down](images/threll-mining.jpg) | ![Approaching the green docking ring at Korrath Station](images/korrath-docking.jpg) |
+| ![Fighting pirates above Korrath with the shield active](images/korrath-combat.jpg) | ![The Korrath depot with the Weapon Lab, gear upgrades and hull repairs](images/korrath-depot.png) |
+| ![Solar flare warning during a firefight above Sable](images/sable-flare.jpg) | ![Fitting equipment to the Nomad's four slots in the hangar](images/hangar.png) |
 
 ## The demo
 
